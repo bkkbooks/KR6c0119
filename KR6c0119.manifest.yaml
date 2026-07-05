@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0119_000.yaml, hash: 'sha256:766ef44d874d8961973529b3a3e2d385713f29536b5f12d0944a5ca02dac1c62'}
-  - {seq: 1, filename: KR6c0119_001.yaml, hash: 'sha256:426e4d0ad87d2b5f299780f143813180a985b9e4a6f453c6b16abd489fc44164'}
+  - {seq: 1, filename: KR6c0119_001.yaml, hash: 'sha256:eb65993433b9368a9d4dc29772464effaa4c3cdd23d31ef57247b93df39080e1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0119_001.markers.yaml, hash: 'sha256:090c243bfd2dda194e5a7a03747eb1ed5d18702b4c64e2eca393ea0f468982fd'}
+  - {seq: 0, role: markers, filename: assets/KR6c0119_000.markers.yaml, hash: 'sha256:14b551ab9036a40c0dfd60f8f67078eb7fc1b826c439fd305e84f7e4dd23e636'}
+  - {seq: 1, role: markers, filename: assets/KR6c0119_001.markers.yaml, hash: 'sha256:c7cd927d3d0dd2b573c8c7cd857aec525595860b5b742210292bc1b4c6e5e3f3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說徧照般若波羅蜜經
   type: juan
   level: 1
-hash: sha256:f4f2f36af2df8dfdb7343e96a54bef6060fccf2a042b48e75f6b3c62a01a0b36
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:931433809fefb5074592ab6239b47cbbf901cb68f67c55fe46e111f6ff0c7412
